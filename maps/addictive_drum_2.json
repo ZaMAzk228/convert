@@ -1,0 +1,16 @@
+{
+  "_comment": "Addictive Drums 2 note map (GM-compatible base). Verify in AD2 MIDI Map window and adjust per ADpak if needed.",
+  "channel": 10,
+  "notes": {
+    "kick": 36,
+    "snare": 38,
+    "closed_hat": 42,
+    "open_hat": 46,
+    "pedal_hat": 44,
+    "low_tom": 45,
+    "mid_tom": 47,
+    "high_tom": 50,
+    "crash": 49,
+    "ride": 51
+  }
+}
