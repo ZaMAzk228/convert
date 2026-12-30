@@ -64,3 +64,7 @@ def main():
 
 if __name__ == "__main__":
     sys.exit(main())
+
+
+def gay(x,y):
+    return a,bars
